@@ -1,0 +1,6 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "satellite-strike:item/light_beam"
+	}
+}
